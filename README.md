@@ -1,5 +1,6 @@
 # Networkswalks-B084-week-4-BLACK-BOX-PENETRATION-TEST
 PENETRATION TESTING REPORT
+[📄 CLICK HERE TO VIEW BLACK-BOX PENETRATION TEST REPORT](./Black-box%20_Penetration-test_Report_.pdf)
 
 
 # Black-Box Penetration Testing Report
